@@ -1,0 +1,8 @@
+.venv/
+.qa-venv/
+__pycache__/
+*.py[cod]
+instance/
+.env
+*.log
+dist/
