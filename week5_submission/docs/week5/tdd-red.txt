@@ -1,0 +1,267 @@
+ACTUAL RED-PHASE RUN: kata unimplemented; reporting alias still points to legacy service.
+test_invalid_count_ranges (week5.test_grades.AttendancePercentageTests.test_invalid_count_ranges) ... 
+  test_invalid_count_ranges (week5.test_grades.AttendancePercentageTests.test_invalid_count_ranges) (attended=-1, eligible=2) ... ERROR
+  test_invalid_count_ranges (week5.test_grades.AttendancePercentageTests.test_invalid_count_ranges) (attended=1, eligible=-1) ... ERROR
+  test_invalid_count_ranges (week5.test_grades.AttendancePercentageTests.test_invalid_count_ranges) (attended=3, eligible=2) ... ERROR
+  test_invalid_count_ranges (week5.test_grades.AttendancePercentageTests.test_invalid_count_ranges) (attended=1, eligible=0) ... ERROR
+test_no_eligible_sessions_is_not_zero_percent (week5.test_grades.AttendancePercentageTests.test_no_eligible_sessions_is_not_zero_percent) ... ERROR
+test_non_integer_counts_and_booleans_are_rejected (week5.test_grades.AttendancePercentageTests.test_non_integer_counts_and_booleans_are_rejected) ... 
+  test_non_integer_counts_and_booleans_are_rejected (week5.test_grades.AttendancePercentageTests.test_non_integer_counts_and_booleans_are_rejected) (attended=True, eligible=2) ... ERROR
+  test_non_integer_counts_and_booleans_are_rejected (week5.test_grades.AttendancePercentageTests.test_non_integer_counts_and_booleans_are_rejected) (attended=1, eligible=False) ... ERROR
+  test_non_integer_counts_and_booleans_are_rejected (week5.test_grades.AttendancePercentageTests.test_non_integer_counts_and_booleans_are_rejected) (attended=1.5, eligible=3) ... ERROR
+  test_non_integer_counts_and_booleans_are_rejected (week5.test_grades.AttendancePercentageTests.test_non_integer_counts_and_booleans_are_rejected) (attended=1, eligible='3') ... ERROR
+  test_non_integer_counts_and_booleans_are_rejected (week5.test_grades.AttendancePercentageTests.test_non_integer_counts_and_booleans_are_rejected) (attended=None, eligible=2) ... ERROR
+test_valid_percentages_and_one_decimal_rounding (week5.test_grades.AttendancePercentageTests.test_valid_percentages_and_one_decimal_rounding) ... 
+  test_valid_percentages_and_one_decimal_rounding (week5.test_grades.AttendancePercentageTests.test_valid_percentages_and_one_decimal_rounding) (attended=0, eligible=4) ... ERROR
+  test_valid_percentages_and_one_decimal_rounding (week5.test_grades.AttendancePercentageTests.test_valid_percentages_and_one_decimal_rounding) (attended=1, eligible=4) ... ERROR
+  test_valid_percentages_and_one_decimal_rounding (week5.test_grades.AttendancePercentageTests.test_valid_percentages_and_one_decimal_rounding) (attended=2, eligible=4) ... ERROR
+  test_valid_percentages_and_one_decimal_rounding (week5.test_grades.AttendancePercentageTests.test_valid_percentages_and_one_decimal_rounding) (attended=3, eligible=4) ... ERROR
+  test_valid_percentages_and_one_decimal_rounding (week5.test_grades.AttendancePercentageTests.test_valid_percentages_and_one_decimal_rounding) (attended=4, eligible=4) ... ERROR
+  test_valid_percentages_and_one_decimal_rounding (week5.test_grades.AttendancePercentageTests.test_valid_percentages_and_one_decimal_rounding) (attended=1, eligible=3) ... ERROR
+  test_valid_percentages_and_one_decimal_rounding (week5.test_grades.AttendancePercentageTests.test_valid_percentages_and_one_decimal_rounding) (attended=2, eligible=3) ... ERROR
+test_legacy_can_use_different_denominators_in_one_report (week5.test_fees.HiddenBugTests.test_legacy_can_use_different_denominators_in_one_report) ... ok
+test_refactored_course_query_count_does_not_grow_with_roster (week5.test_fees.HiddenBugTests.test_refactored_course_query_count_does_not_grow_with_roster) ... FAIL
+test_refactored_report_captures_time_once (week5.test_fees.HiddenBugTests.test_refactored_report_captures_time_once) ... FAIL
+test_absent_manual_correction_affects_summary (week5.test_fees.LegacyCharacterizationTests.test_absent_manual_correction_affects_summary) ... ok
+test_active_checkins_do_not_count_before_deadline (week5.test_fees.LegacyCharacterizationTests.test_active_checkins_do_not_count_before_deadline) ... ok
+test_course_report_alphabetical_roster_and_counts (week5.test_fees.LegacyCharacterizationTests.test_course_report_alphabetical_roster_and_counts) ... ok
+test_empty_course_roster_has_no_synthetic_student (week5.test_fees.LegacyCharacterizationTests.test_empty_course_roster_has_no_synthetic_student) ... ok
+test_enrolled_at_start_is_eligible_but_later_is_not (week5.test_fees.LegacyCharacterizationTests.test_enrolled_at_start_is_eligible_but_later_is_not) ... ok
+test_exact_deadline_counts_present_and_missing_as_absent (week5.test_fees.LegacyCharacterizationTests.test_exact_deadline_counts_present_and_missing_as_absent) ... ok
+test_explicitly_closed_session_counts_early (week5.test_fees.LegacyCharacterizationTests.test_explicitly_closed_session_counts_early) ... ok
+test_history_shape_and_implicit_absence (week5.test_fees.LegacyCharacterizationTests.test_history_shape_and_implicit_absence) ... ok
+test_instructor_ownership_student_denial_and_admin_access (week5.test_fees.LegacyCharacterizationTests.test_instructor_ownership_student_denial_and_admin_access) ... ok
+test_zero_eligible_is_na (week5.test_fees.LegacyCharacterizationTests.test_zero_eligible_is_na) ... ok
+test_absent_manual_correction_affects_summary (week5.test_fees.RefactoredCharacterizationTests.test_absent_manual_correction_affects_summary) ... ok
+test_active_checkins_do_not_count_before_deadline (week5.test_fees.RefactoredCharacterizationTests.test_active_checkins_do_not_count_before_deadline) ... ok
+test_course_report_alphabetical_roster_and_counts (week5.test_fees.RefactoredCharacterizationTests.test_course_report_alphabetical_roster_and_counts) ... ok
+test_empty_course_roster_has_no_synthetic_student (week5.test_fees.RefactoredCharacterizationTests.test_empty_course_roster_has_no_synthetic_student) ... ok
+test_enrolled_at_start_is_eligible_but_later_is_not (week5.test_fees.RefactoredCharacterizationTests.test_enrolled_at_start_is_eligible_but_later_is_not) ... ok
+test_exact_deadline_counts_present_and_missing_as_absent (week5.test_fees.RefactoredCharacterizationTests.test_exact_deadline_counts_present_and_missing_as_absent) ... ok
+test_explicitly_closed_session_counts_early (week5.test_fees.RefactoredCharacterizationTests.test_explicitly_closed_session_counts_early) ... ok
+test_history_shape_and_implicit_absence (week5.test_fees.RefactoredCharacterizationTests.test_history_shape_and_implicit_absence) ... ok
+test_instructor_ownership_student_denial_and_admin_access (week5.test_fees.RefactoredCharacterizationTests.test_instructor_ownership_student_denial_and_admin_access) ... ok
+test_zero_eligible_is_na (week5.test_fees.RefactoredCharacterizationTests.test_zero_eligible_is_na) ... ok
+
+======================================================================
+ERROR: test_invalid_count_ranges (week5.test_grades.AttendancePercentageTests.test_invalid_count_ranges) (attended=-1, eligible=2)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\test_grades.py", line 25, in test_invalid_count_ranges
+    attendance_percentage(attended, eligible)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\grades.py", line 6, in attendance_percentage
+    raise NotImplementedError('Red phase: implement the attendance kata')
+NotImplementedError: Red phase: implement the attendance kata
+
+======================================================================
+ERROR: test_invalid_count_ranges (week5.test_grades.AttendancePercentageTests.test_invalid_count_ranges) (attended=1, eligible=-1)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\test_grades.py", line 25, in test_invalid_count_ranges
+    attendance_percentage(attended, eligible)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\grades.py", line 6, in attendance_percentage
+    raise NotImplementedError('Red phase: implement the attendance kata')
+NotImplementedError: Red phase: implement the attendance kata
+
+======================================================================
+ERROR: test_invalid_count_ranges (week5.test_grades.AttendancePercentageTests.test_invalid_count_ranges) (attended=3, eligible=2)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\test_grades.py", line 25, in test_invalid_count_ranges
+    attendance_percentage(attended, eligible)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\grades.py", line 6, in attendance_percentage
+    raise NotImplementedError('Red phase: implement the attendance kata')
+NotImplementedError: Red phase: implement the attendance kata
+
+======================================================================
+ERROR: test_invalid_count_ranges (week5.test_grades.AttendancePercentageTests.test_invalid_count_ranges) (attended=1, eligible=0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\test_grades.py", line 25, in test_invalid_count_ranges
+    attendance_percentage(attended, eligible)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\grades.py", line 6, in attendance_percentage
+    raise NotImplementedError('Red phase: implement the attendance kata')
+NotImplementedError: Red phase: implement the attendance kata
+
+======================================================================
+ERROR: test_no_eligible_sessions_is_not_zero_percent (week5.test_grades.AttendancePercentageTests.test_no_eligible_sessions_is_not_zero_percent)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\test_grades.py", line 11, in test_no_eligible_sessions_is_not_zero_percent
+    self.assertIsNone(attendance_percentage(0, 0))
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\grades.py", line 6, in attendance_percentage
+    raise NotImplementedError('Red phase: implement the attendance kata')
+NotImplementedError: Red phase: implement the attendance kata
+
+======================================================================
+ERROR: test_non_integer_counts_and_booleans_are_rejected (week5.test_grades.AttendancePercentageTests.test_non_integer_counts_and_booleans_are_rejected) (attended=True, eligible=2)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\test_grades.py", line 31, in test_non_integer_counts_and_booleans_are_rejected
+    attendance_percentage(attended, eligible)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\grades.py", line 6, in attendance_percentage
+    raise NotImplementedError('Red phase: implement the attendance kata')
+NotImplementedError: Red phase: implement the attendance kata
+
+======================================================================
+ERROR: test_non_integer_counts_and_booleans_are_rejected (week5.test_grades.AttendancePercentageTests.test_non_integer_counts_and_booleans_are_rejected) (attended=1, eligible=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\test_grades.py", line 31, in test_non_integer_counts_and_booleans_are_rejected
+    attendance_percentage(attended, eligible)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\grades.py", line 6, in attendance_percentage
+    raise NotImplementedError('Red phase: implement the attendance kata')
+NotImplementedError: Red phase: implement the attendance kata
+
+======================================================================
+ERROR: test_non_integer_counts_and_booleans_are_rejected (week5.test_grades.AttendancePercentageTests.test_non_integer_counts_and_booleans_are_rejected) (attended=1.5, eligible=3)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\test_grades.py", line 31, in test_non_integer_counts_and_booleans_are_rejected
+    attendance_percentage(attended, eligible)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\grades.py", line 6, in attendance_percentage
+    raise NotImplementedError('Red phase: implement the attendance kata')
+NotImplementedError: Red phase: implement the attendance kata
+
+======================================================================
+ERROR: test_non_integer_counts_and_booleans_are_rejected (week5.test_grades.AttendancePercentageTests.test_non_integer_counts_and_booleans_are_rejected) (attended=1, eligible='3')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\test_grades.py", line 31, in test_non_integer_counts_and_booleans_are_rejected
+    attendance_percentage(attended, eligible)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\grades.py", line 6, in attendance_percentage
+    raise NotImplementedError('Red phase: implement the attendance kata')
+NotImplementedError: Red phase: implement the attendance kata
+
+======================================================================
+ERROR: test_non_integer_counts_and_booleans_are_rejected (week5.test_grades.AttendancePercentageTests.test_non_integer_counts_and_booleans_are_rejected) (attended=None, eligible=2)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\test_grades.py", line 31, in test_non_integer_counts_and_booleans_are_rejected
+    attendance_percentage(attended, eligible)
+    ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\grades.py", line 6, in attendance_percentage
+    raise NotImplementedError('Red phase: implement the attendance kata')
+NotImplementedError: Red phase: implement the attendance kata
+
+======================================================================
+ERROR: test_valid_percentages_and_one_decimal_rounding (week5.test_grades.AttendancePercentageTests.test_valid_percentages_and_one_decimal_rounding) (attended=0, eligible=4)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\test_grades.py", line 19, in test_valid_percentages_and_one_decimal_rounding
+    self.assertEqual(attendance_percentage(attended, eligible), expected)
+                     ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\grades.py", line 6, in attendance_percentage
+    raise NotImplementedError('Red phase: implement the attendance kata')
+NotImplementedError: Red phase: implement the attendance kata
+
+======================================================================
+ERROR: test_valid_percentages_and_one_decimal_rounding (week5.test_grades.AttendancePercentageTests.test_valid_percentages_and_one_decimal_rounding) (attended=1, eligible=4)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\test_grades.py", line 19, in test_valid_percentages_and_one_decimal_rounding
+    self.assertEqual(attendance_percentage(attended, eligible), expected)
+                     ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\grades.py", line 6, in attendance_percentage
+    raise NotImplementedError('Red phase: implement the attendance kata')
+NotImplementedError: Red phase: implement the attendance kata
+
+======================================================================
+ERROR: test_valid_percentages_and_one_decimal_rounding (week5.test_grades.AttendancePercentageTests.test_valid_percentages_and_one_decimal_rounding) (attended=2, eligible=4)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\test_grades.py", line 19, in test_valid_percentages_and_one_decimal_rounding
+    self.assertEqual(attendance_percentage(attended, eligible), expected)
+                     ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\grades.py", line 6, in attendance_percentage
+    raise NotImplementedError('Red phase: implement the attendance kata')
+NotImplementedError: Red phase: implement the attendance kata
+
+======================================================================
+ERROR: test_valid_percentages_and_one_decimal_rounding (week5.test_grades.AttendancePercentageTests.test_valid_percentages_and_one_decimal_rounding) (attended=3, eligible=4)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\test_grades.py", line 19, in test_valid_percentages_and_one_decimal_rounding
+    self.assertEqual(attendance_percentage(attended, eligible), expected)
+                     ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\grades.py", line 6, in attendance_percentage
+    raise NotImplementedError('Red phase: implement the attendance kata')
+NotImplementedError: Red phase: implement the attendance kata
+
+======================================================================
+ERROR: test_valid_percentages_and_one_decimal_rounding (week5.test_grades.AttendancePercentageTests.test_valid_percentages_and_one_decimal_rounding) (attended=4, eligible=4)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\test_grades.py", line 19, in test_valid_percentages_and_one_decimal_rounding
+    self.assertEqual(attendance_percentage(attended, eligible), expected)
+                     ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\grades.py", line 6, in attendance_percentage
+    raise NotImplementedError('Red phase: implement the attendance kata')
+NotImplementedError: Red phase: implement the attendance kata
+
+======================================================================
+ERROR: test_valid_percentages_and_one_decimal_rounding (week5.test_grades.AttendancePercentageTests.test_valid_percentages_and_one_decimal_rounding) (attended=1, eligible=3)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\test_grades.py", line 19, in test_valid_percentages_and_one_decimal_rounding
+    self.assertEqual(attendance_percentage(attended, eligible), expected)
+                     ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\grades.py", line 6, in attendance_percentage
+    raise NotImplementedError('Red phase: implement the attendance kata')
+NotImplementedError: Red phase: implement the attendance kata
+
+======================================================================
+ERROR: test_valid_percentages_and_one_decimal_rounding (week5.test_grades.AttendancePercentageTests.test_valid_percentages_and_one_decimal_rounding) (attended=2, eligible=3)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\test_grades.py", line 19, in test_valid_percentages_and_one_decimal_rounding
+    self.assertEqual(attendance_percentage(attended, eligible), expected)
+                     ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\grades.py", line 6, in attendance_percentage
+    raise NotImplementedError('Red phase: implement the attendance kata')
+NotImplementedError: Red phase: implement the attendance kata
+
+======================================================================
+FAIL: test_refactored_course_query_count_does_not_grow_with_roster (week5.test_fees.HiddenBugTests.test_refactored_course_query_count_does_not_grow_with_roster)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\test_fees.py", line 120, in test_refactored_course_query_count_does_not_grow_with_roster
+    self.assertEqual(len(selects), 3)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+AssertionError: 6 != 3
+
+======================================================================
+FAIL: test_refactored_report_captures_time_once (week5.test_fees.HiddenBugTests.test_refactored_report_captures_time_once)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\m8rfa\qr attendance system\week5_submission\week5\test_fees.py", line 111, in test_refactored_report_captures_time_once
+    self.assertEqual([row['total'] for row in report], [0, 0, 0])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [0, 1, 0] != [0, 0, 0]
+
+First differing element 1:
+1
+0
+
+- [0, 1, 0]
+?     ^
+
++ [0, 0, 0]
+?     ^
+
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.041s
+
+FAILED (failures=2, errors=17)
+
+Exit code: 1

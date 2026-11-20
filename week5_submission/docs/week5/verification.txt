@@ -1,0 +1,50 @@
+$ python -m unittest discover -s week5 -t . -v
+test_legacy_can_use_different_denominators_in_one_report (week5.test_fees.HiddenBugTests.test_legacy_can_use_different_denominators_in_one_report) ... ok
+test_refactored_course_query_count_does_not_grow_with_roster (week5.test_fees.HiddenBugTests.test_refactored_course_query_count_does_not_grow_with_roster) ... ok
+test_refactored_report_captures_time_once (week5.test_fees.HiddenBugTests.test_refactored_report_captures_time_once) ... ok
+test_absent_manual_correction_affects_summary (week5.test_fees.LegacyCharacterizationTests.test_absent_manual_correction_affects_summary) ... ok
+test_active_checkins_do_not_count_before_deadline (week5.test_fees.LegacyCharacterizationTests.test_active_checkins_do_not_count_before_deadline) ... ok
+test_course_report_alphabetical_roster_and_counts (week5.test_fees.LegacyCharacterizationTests.test_course_report_alphabetical_roster_and_counts) ... ok
+test_empty_course_roster_has_no_synthetic_student (week5.test_fees.LegacyCharacterizationTests.test_empty_course_roster_has_no_synthetic_student) ... ok
+test_enrolled_at_start_is_eligible_but_later_is_not (week5.test_fees.LegacyCharacterizationTests.test_enrolled_at_start_is_eligible_but_later_is_not) ... ok
+test_exact_deadline_counts_present_and_missing_as_absent (week5.test_fees.LegacyCharacterizationTests.test_exact_deadline_counts_present_and_missing_as_absent) ... ok
+test_explicitly_closed_session_counts_early (week5.test_fees.LegacyCharacterizationTests.test_explicitly_closed_session_counts_early) ... ok
+test_history_shape_and_implicit_absence (week5.test_fees.LegacyCharacterizationTests.test_history_shape_and_implicit_absence) ... ok
+test_instructor_ownership_student_denial_and_admin_access (week5.test_fees.LegacyCharacterizationTests.test_instructor_ownership_student_denial_and_admin_access) ... ok
+test_multiple_sessions_rounding_and_history_order (week5.test_fees.LegacyCharacterizationTests.test_multiple_sessions_rounding_and_history_order) ... ok
+test_zero_eligible_is_na (week5.test_fees.LegacyCharacterizationTests.test_zero_eligible_is_na) ... ok
+test_absent_manual_correction_affects_summary (week5.test_fees.RefactoredCharacterizationTests.test_absent_manual_correction_affects_summary) ... ok
+test_active_checkins_do_not_count_before_deadline (week5.test_fees.RefactoredCharacterizationTests.test_active_checkins_do_not_count_before_deadline) ... ok
+test_course_report_alphabetical_roster_and_counts (week5.test_fees.RefactoredCharacterizationTests.test_course_report_alphabetical_roster_and_counts) ... ok
+test_empty_course_roster_has_no_synthetic_student (week5.test_fees.RefactoredCharacterizationTests.test_empty_course_roster_has_no_synthetic_student) ... ok
+test_enrolled_at_start_is_eligible_but_later_is_not (week5.test_fees.RefactoredCharacterizationTests.test_enrolled_at_start_is_eligible_but_later_is_not) ... ok
+test_exact_deadline_counts_present_and_missing_as_absent (week5.test_fees.RefactoredCharacterizationTests.test_exact_deadline_counts_present_and_missing_as_absent) ... ok
+test_explicitly_closed_session_counts_early (week5.test_fees.RefactoredCharacterizationTests.test_explicitly_closed_session_counts_early) ... ok
+test_history_shape_and_implicit_absence (week5.test_fees.RefactoredCharacterizationTests.test_history_shape_and_implicit_absence) ... ok
+test_instructor_ownership_student_denial_and_admin_access (week5.test_fees.RefactoredCharacterizationTests.test_instructor_ownership_student_denial_and_admin_access) ... ok
+test_multiple_sessions_rounding_and_history_order (week5.test_fees.RefactoredCharacterizationTests.test_multiple_sessions_rounding_and_history_order) ... ok
+test_zero_eligible_is_na (week5.test_fees.RefactoredCharacterizationTests.test_zero_eligible_is_na) ... ok
+test_invalid_count_ranges (week5.test_grades.AttendancePercentageTests.test_invalid_count_ranges) ... ok
+test_no_eligible_sessions_is_not_zero_percent (week5.test_grades.AttendancePercentageTests.test_no_eligible_sessions_is_not_zero_percent) ... ok
+test_non_integer_counts_and_booleans_are_rejected (week5.test_grades.AttendancePercentageTests.test_non_integer_counts_and_booleans_are_rejected) ... ok
+test_valid_percentages_and_one_decimal_rounding (week5.test_grades.AttendancePercentageTests.test_valid_percentages_and_one_decimal_rounding) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.034s
+
+OK
+
+Exit code: 0
+
+$ python -m ruff check --config pyproject.toml week5/grades.py week5/test_grades.py week5/fees.py week5/test_fees.py week5/fixtures.py week5/project_context.py tools/capture_quality.py tools/verify_submission.py tools/build_submission.py
+All checks passed!
+
+Exit code: 0
+
+$ python -m pylint --rcfile=pyproject.toml --reports=n week5/grades.py week5/fees.py week5/project_context.py
+
+------------------------------------
+Your code has been rated at 10.00/10
+
+
+Exit code: 0

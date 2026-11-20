@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+.pylint_cache/
+QR_Attendance_Week5.zip

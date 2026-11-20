@@ -1,0 +1,8 @@
+{
+  "target": "week5/legacy_fees.py",
+  "ruff_count": 5,
+  "pylint_count": 7,
+  "pylint_score": 6.666666666666667,
+  "ruff_exit_code": 1,
+  "pylint_exit_code": 16
+}

@@ -1,0 +1,12 @@
+{
+  "repository": "Monged-M/qr-attendance",
+  "branch": "week5-quality",
+  "base": "main",
+  "pr_number": 1,
+  "pr_url": "https://github.com/Monged-M/qr-attendance/pull/1",
+  "reviewer": "yasminwshoman",
+  "review_requested": false,
+  "lms_status": "User will submit personally; no assistant LMS submission requested or performed.",
+  "review_request_error": "GitHub API 422: Reviews may only be requested from collaborators. One or more of the users or teams you specified is not a collaborator of the Monged-M/qr-attendance repository.",
+  "review_mention_url": "https://github.com/Monged-M/qr-attendance/pull/1#issuecomment-7044898630"
+}
