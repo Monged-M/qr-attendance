@@ -1,0 +1,9 @@
+Actual published Week 5 development commits, oldest first.
+Base: c18a1276df31597845888bec22b973304e88240c (main)
+
+3a8c9a5 test: week5 characterize attendance reports and reproduce deadline bug
+3ad4cc5 refactor: week5 capture one report instant and remove N-plus-one queries
+913a359 docs: week5 findings measured comparison and honest pairing reflection
+
+A later documentation-only commit records PR/review links.
+No partner co-author identity or completed pairing session is claimed.
