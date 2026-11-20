@@ -1,0 +1,14 @@
+QR Attendance Week 5: actual after refactoring output
+
+$ python -m ruff check --config pyproject.toml --output-format concise week5/fees.py
+All checks passed!
+
+Exit code: 0
+
+$ python -m pylint --rcfile=pyproject.toml --reports=n --score=y week5/fees.py
+
+------------------------------------
+Your code has been rated at 10.00/10
+
+
+Exit code: 0
