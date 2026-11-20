@@ -1,0 +1,28 @@
+QR Attendance Week 5: actual before refactoring output
+
+$ python -m ruff check --config pyproject.toml --output-format concise week5/legacy_fees.py
+week5\legacy_fees.py:2:1: I001 [*] Import block is un-sorted or un-formatted
+week5\legacy_fees.py:22:101: E501 Line too long (108 > 100)
+week5\legacy_fees.py:24:101: E501 Line too long (133 > 100)
+week5\legacy_fees.py:35:101: E501 Line too long (210 > 100)
+week5\legacy_fees.py:36:101: E501 Line too long (106 > 100)
+Found 5 errors.
+[*] 1 fixable with `--fix`.
+
+Exit code: 1
+
+$ python -m pylint --rcfile=pyproject.toml --reports=n --score=y week5/legacy_fees.py
+************* Module week5.legacy_fees
+week5\legacy_fees.py:24:0: C0301: Line too long (133/100) (line-too-long)
+week5\legacy_fees.py:35:0: C0301: Line too long (210/100) (line-too-long)
+week5\legacy_fees.py:36:0: C0301: Line too long (106/100) (line-too-long)
+week5\legacy_fees.py:6:0: C0115: Missing class docstring (missing-class-docstring)
+week5\legacy_fees.py:10:4: C0116: Missing function or method docstring (missing-function-docstring)
+week5\legacy_fees.py:26:4: C0116: Missing function or method docstring (missing-function-docstring)
+week5\legacy_fees.py:33:4: C0116: Missing function or method docstring (missing-function-docstring)
+
+-----------------------------------
+Your code has been rated at 6.67/10
+
+
+Exit code: 16

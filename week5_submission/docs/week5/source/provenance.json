@@ -1,0 +1,7 @@
+{
+  "source_path": "services/reporting_service.py",
+  "source_sha256": "1e2bc2f2d91aeac8f79416098aa8808e6a667c2130d9c9c80deebe453e22b282",
+  "local_head": "67b18fa2b8f5ac3ae8067405a43343e5bbaebd16",
+  "adaptation": "Only two imports replaced in week5/legacy_fees.py for standalone execution; business logic unchanged.",
+  "schema_sha256": "c222e50d072d28c2d0e35b5c638d814f197eb324de472bb064280850855db1dc"
+}
