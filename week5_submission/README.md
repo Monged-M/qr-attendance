@@ -43,4 +43,4 @@ The defect is real: the original course report calls the clock for each student.
 
 The branch is `week5-quality`. Tests-first, implementation and documentation are recorded as separate actual commits. This is AI-assisted work; no human pair session or co-author identity is invented. `yasminwshoman` is the requested human reviewer. The repository originally has `master`; the requested `main` target is created from the existing remote baseline without changing application files or the default branch.
 
-See `docs/week5/submission.md` for the verified PR/review state and remaining LMS steps, and `docs/week5/git-history.txt` for commit evidence. The LMS assignment URL and deadline must be provided before an LMS submission can be completed. A review request does not mean a review has already occurred.
+See `docs/week5/submission.md` for the verified PR/review state and `docs/week5/git-history.txt` for commit evidence. The user will submit the PR link or ZIP to the LMS personally; no LMS access or submission is requested from the assistant. A review request does not mean a review has already occurred.

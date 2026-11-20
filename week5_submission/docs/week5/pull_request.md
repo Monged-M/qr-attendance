@@ -6,4 +6,4 @@ All deliverables are under `week5_submission/`, with rubric-compatible code path
 
 Validation: 29 unittest tests pass; the reporting service goes from 5 Ruff / 7 Pylint findings (6.67/10) to zero findings (10.00/10) with unchanged lint settings. Eleven shared characterization cases run against both legacy and refactored services. Separate tests reproduce the changing-clock bug, fix it, and verify query count stays constant as the roster grows.
 
-Review focus for @yasminwshoman: verify exact deadline handling, late-enrollment denominators, N/A and implicit absence, ownership checks, and the aggregate SQL. The pairing reflection explicitly identifies AI assistance and does not claim an unobserved human pairing session. LMS submission remains pending the assignment URL and deadline.
+Review focus for @yasminwshoman: verify exact deadline handling, late-enrollment denominators, N/A and implicit absence, ownership checks, and the aggregate SQL. The pairing reflection explicitly identifies AI assistance and does not claim an unobserved human pairing session. The user will submit to the LMS personally; this delivery covers GitHub and the portable submission package.
