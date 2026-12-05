@@ -63,3 +63,10 @@ Real webcam capture, permission denial, autofocus/readability at classroom dista
 4. Resize the instructor display, verify QR is readable at a reasonable distance; use browser zoom if necessary.
 
 The [README demonstration](../README.md) walks through enrollment, sessions, check-in, reporting, corrections and authorization. Rotating codes do not prove physical presence. Stretch features remain unimplemented.
+
+
+## Gherkin scenarios and CI (added December 2026)
+
+`features/attendance.feature` has 9 scenarios (11 runs with outlines): check-in success, duplicate rejection, QR rotation at 29/30 s, deadline at 599/600 s, unenrolled student, early close, audited correction, correction without reason, percentage over completed sessions. Step code is in `features/steps/attendance_steps.py` and reuses `tests/attendance_base.py`. Run with `behave features`.
+
+`.github/workflows/ci.yml` runs `ruff check .`, `coverage run -m unittest discover` with `--fail-under=80`, `behave features`, then builds and smoke-tests the Docker image. Last measured coverage was 88% (routes/admin.py 53%, run.py 0%); re-measure after the first CI run.

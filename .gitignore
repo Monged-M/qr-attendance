@@ -6,6 +6,11 @@ instance/
 .env
 *.log
 dist/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.pytest_cache/
 # Local ngrok credentials and downloaded executable
 ngrok.yml
 ngrok.yaml

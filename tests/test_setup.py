@@ -1,7 +1,6 @@
 from tests.base import AppTestCase
 from app import create_app
 from services.clock import timestamp
-from services.demo_service import seed_demo
 from unittest.mock import patch
 
 

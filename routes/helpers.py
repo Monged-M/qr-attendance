@@ -1,4 +1,4 @@
-from flask import abort, current_app, g
+from flask import abort, current_app
 from database import get_db
 from routes.courses import permitted_course
 from services.attendance_service import AttendanceService

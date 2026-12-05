@@ -1,0 +1,18 @@
+[tool.ruff]
+line-length = 200
+target-version = "py311"
+extend-exclude = [".venv", ".qa-venv", "static", "instance", "dist"]
+
+[tool.ruff.lint]
+# pyflakes + pycodestyle only; the code base keeps grouped, unsorted imports.
+select = ["E", "F", "W"]
+# E501: the existing code base uses long single-line statements; not reformatted to avoid risk before delivery.
+ignore = ["E501", "E701", "E702"]
+
+[tool.coverage.run]
+branch = false
+omit = ["tests/*", "tools/*", "features/*", ".venv/*", ".qa-venv/*"]
+
+[tool.coverage.report]
+fail_under = 80
+show_missing = true
