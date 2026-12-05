@@ -1,5 +1,5 @@
 import sqlite3
-from flask import Blueprint, current_app, flash, g, redirect, render_template, request, session, url_for
+from flask import Blueprint, current_app, flash, redirect, render_template, request, session, url_for
 from werkzeug.security import check_password_hash, generate_password_hash
 from database import get_db
 from security import roles_required, valid_email

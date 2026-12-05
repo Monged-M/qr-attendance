@@ -1,0 +1,17 @@
+.git
+.github
+.venv
+.qa-venv
+.mypy_cache
+.ruff_cache
+__pycache__
+*.pyc
+instance
+dist
+.env
+.coverage
+docs
+features
+tests
+tools
+*.ps1

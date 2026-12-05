@@ -1,6 +1,5 @@
 """Signed, session-relative 30-second QR tokens, without clock grace periods."""
 import base64
-import hashlib
 import hmac
 import json
 import re

@@ -1,6 +1,5 @@
 from concurrent.futures import ThreadPoolExecutor
 from threading import Barrier, Event
-import sqlite3
 from tests.attendance_base import AttendanceTestCase
 from database import connect
 from services.qr_service import QRTokenService

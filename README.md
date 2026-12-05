@@ -2,7 +2,7 @@
 
 A complete university Flask project: student registration, role dashboards, administrator course/enrollment management, signed rotating QR attendance, browser scanning, live participation, completed-session reports, and audited manual corrections.
 
-**Stack:** Python 3.11+, Flask, Jinja2, sqlite3/SQLite, Werkzeug, qrcode, Bootstrap 5 and vanilla JavaScript. No Node, ORM, Docker or database service. Bootstrap and the QR decoder are bundled under `static/vendor`, including licenses, for offline runtime. Internet is needed only for initial Python installation.
+**Stack:** Python 3.11+, Flask, Jinja2, sqlite3/SQLite, Werkzeug, qrcode, Bootstrap 5 and vanilla JavaScript. No Node, ORM or database service. A Dockerfile is provided for deployment. Bootstrap and the QR decoder are bundled under `static/vendor`, including licenses, for offline runtime. Internet is needed only for initial Python installation.
 
 ## Run on Windows (PowerShell)
 
@@ -108,7 +108,18 @@ tools/           asset download, optional browser QA, source ZIP packaging
 instance/        ignored runtime database and local secret
 ```
 
-Start with [requirements](docs/requirements.md), [architecture/schema decisions](docs/architecture.md), [user stories](docs/user_stories.md), [backlog](docs/product_backlog.md), [sprint plan](docs/sprint_plan.md) and five `docs/sprint_*_report.md` files. Planning and each sprint are committed locally; no repository has been pushed to a remote. The direct all-sprints request superseded the pasted approval pauses. The ZIP is source-only; the working directory contains the local Git history. To initialize history after extracting the ZIP, run `git init`, `git add .`, then `git commit -m "Initial project"`.
+Start with [requirements](docs/requirements.md), [architecture/schema decisions](docs/architecture.md), [user stories](docs/user_stories.md), [backlog](docs/product_backlog.md), [sprint plan](docs/sprint_plan.md) and five `docs/sprint_*_report.md` files. Planning and each sprint were committed locally first; see the links below for the remote repository, CI and deployed URL once published. The direct all-sprints request superseded the pasted approval pauses. The ZIP is source-only; the working directory contains the local Git history. To initialize history after extracting the ZIP, run `git init`, `git add .`, then `git commit -m "Initial project"`.
+
+## Quality, CI and deployment
+
+- **Lint:** `pip install -r requirements-dev.txt` then `ruff check .` (config in `pyproject.toml`).
+- **Tests with coverage gate (80%):** `coverage run -m unittest discover` then `coverage report --fail-under=80`.
+- **Gherkin scenarios (BDD):** `behave features` (9 scenarios in `features/attendance.feature`, steps reuse the test fixtures).
+- **CI:** `.github/workflows/ci.yml` runs lint, tests + coverage gate, behave, Docker build and a container smoke test on every push/PR to `master`.
+- **Docker / deploy:** `docker build -t qr-attendance .`; production entry is `gunicorn wsgi:app`. See [docs/deployment.md](docs/deployment.md).
+- **Process docs:** [user stories (Given-When-Then)](docs/user_stories.md), [Definition of Done](docs/definition_of_done.md), [Jira setup](docs/jira_setup.md), [roles and rotation](docs/roles_and_rotation.md), [user feedback](docs/user_feedback.md), [Sprint 4 retro](docs/retro_sprint4.md), [AI log](docs/ai-log.md), [demo script](docs/demo_script.md).
+
+Links (fill in): Repository: [ ] · Deployed app: [ ] · Jira board: [ ]
 
 ## Configuration and troubleshooting
 
