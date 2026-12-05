@@ -11,3 +11,7 @@ dist/
 .coverage
 htmlcov/
 .pytest_cache/
+# Local ngrok credentials and downloaded executable
+ngrok.yml
+ngrok.yaml
+ngrok.exe

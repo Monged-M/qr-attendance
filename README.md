@@ -2,7 +2,7 @@
 
 A complete university Flask project: student registration, role dashboards, administrator course/enrollment management, signed rotating QR attendance, browser scanning, live participation, completed-session reports, and audited manual corrections.
 
-**Stack:** Python 3.11+, Flask, Jinja2, sqlite3/SQLite, Werkzeug, qrcode, Bootstrap 5 and vanilla JavaScript. No Node, ORM or database service. A Dockerfile is provided for deployment. Bootstrap and the QR decoder are bundled under `static/vendor`, including licenses, for offline runtime. Internet is needed only for initial Python installation.
+**Stack:** Python 3.11+, Flask, Jinja2, sqlite3/SQLite, Werkzeug, qrcode, Bootstrap 5 and vanilla JavaScript. No Node, ORM, Docker or database service. Bootstrap and the QR decoder are bundled under `static/vendor`, including licenses, for offline runtime. Local use needs internet only for initial dependency installation; sharing through ngrok requires an active internet connection.
 
 ## Run on Windows (PowerShell)
 
@@ -24,6 +24,46 @@ python -m venv .venv
 ```
 
 Dependencies and sample data are already prepared in the delivered workspace. To run that workspace immediately, use `.\.venv\Scripts\python.exe run.py`. The portable ZIP includes source and bundled frontend assets; install Python packages after extracting it.
+
+## Share online with ngrok
+
+ngrok provides a public HTTPS URL for the app running on your laptop. Complete the local setup above first. The app continues to bind to `127.0.0.1:5000`; the tunnel forwards public requests to it. The HTTPS URL can also be opened on a phone for camera-based QR scanning, subject to browser camera permission.
+
+1. Install ngrok from the [official Windows download page](https://ngrok.com/download/windows), or use:
+
+   ```powershell
+   winget install ngrok -s msstore
+   ```
+
+   Open a new terminal after installation. As a portable alternative, extract the official Windows ZIP so the executable is at `dist/ngrok/ngrok.exe`. This ignored executable is already present in the prepared local workspace and is not included in Git or source archives. For the following configuration command, replace `ngrok` with `.\dist\ngrok\ngrok.exe` when using the portable copy.
+
+2. Sign in to ngrok and copy your token from [Your Authtoken](https://dashboard.ngrok.com/get-started/your-authtoken). From the project folder, save it locally, replacing `YOUR_TOKEN`:
+
+   ```powershell
+   ngrok config add-authtoken YOUR_TOKEN --config .\instance\ngrok.yml
+   ```
+
+   Local setup creates `instance/`. The configuration contains a secret: keep the token private. `instance/`, `ngrok.yml`, and `ngrok.yaml` are ignored by Git. The sharing script uses `instance/ngrok.yml` when present, otherwise ngrok's default user configuration.
+
+3. Keep the app running in one terminal:
+
+   ```powershell
+   .\start.ps1
+   ```
+
+4. In a second terminal, from the project folder, start the tunnel:
+
+   ```powershell
+   .\share-ngrok.ps1
+   ```
+
+   The script finds the portable or installed ngrok client, checks its configuration, and checks that the local login page responds before starting the tunnel. Share the **HTTPS Forwarding URL** printed by ngrok. If PowerShell blocks scripts, run `.\.venv\Scripts\python.exe run.py` and, in another terminal, `.\dist\ngrok\ngrok.exe http http://127.0.0.1:5000 --config .\instance\ngrok.yml` (or use `ngrok` for an installed client).
+
+Keep the laptop awake, connected to the internet, and both processes running. Press **Ctrl+C** in the ngrok terminal to stop public access; stopping the app also makes the site unavailable. Repeat steps 3 and 4 next time; account configuration is only needed once. Use the URL printed by the current tunnel rather than assuming a previous address is active. If a tunnel is already running on this PC, reuse its URL or stop it before starting another.
+
+The prepared demo uses the sample accounts listed below. Use sample data for demonstrations and change the sample passwords before sharing with untrusted users. This tunnel is for local demonstrations; it does not create a permanent hosted deployment. See the [official ngrok setup guide](https://ngrok.com/docs/start).
+
+Automatic Vercel deployments are disabled for all branches by `vercel.json`; use the ngrok workflow above for public demonstrations. To fully disconnect an existing Vercel project, open its **Settings > Git > Connected Git Repository > Disconnect**. Disabling future deployments does not delete checks already recorded on older commits. See [Vercel Git configuration](https://vercel.com/docs/project-configuration/git-configuration) and [disconnecting a repository](https://vercel.com/docs/project-configuration/git-settings).
 
 ## Run on macOS / Linux
 
@@ -96,7 +136,7 @@ Optional browser QA is in `tools/browser_smoke.py`. It requires Selenium and Chr
 
 ```text
 app.py, config.py, database.py, models.py, security.py, schema.sql
-run.py, setup.ps1, start.ps1, requirements.txt
+run.py, setup.ps1, start.ps1, share-ngrok.ps1, requirements.txt
 routes/          auth, admin, courses, instructor, student
 services/        clock, course rules, QR, attendance, reporting, demo seed
 templates/       reusable Jinja2 views for all three roles
