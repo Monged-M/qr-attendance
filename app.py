@@ -93,3 +93,4 @@ def create_app(test_config=None):
         click.echo(f'Created {count} demo users and 2 courses. Emails: admin@university.edu, instructor@university.edu, student@university.edu. Use the supplied demo password.')
 
     return app
+":"
