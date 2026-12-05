@@ -6,3 +6,7 @@ instance/
 .env
 *.log
 dist/
+# Local ngrok credentials and downloaded executable
+ngrok.yml
+ngrok.yaml
+ngrok.exe
