@@ -63,6 +63,8 @@ Keep the laptop awake, connected to the internet, and both processes running. Pr
 
 The prepared demo uses the sample accounts listed below. Use sample data for demonstrations and change the sample passwords before sharing with untrusted users. This tunnel is for local demonstrations; it does not create a permanent hosted deployment. See the [official ngrok setup guide](https://ngrok.com/docs/start).
 
+Automatic Vercel deployments are disabled for all branches by `vercel.json`; use the ngrok workflow above for public demonstrations. To fully disconnect an existing Vercel project, open its **Settings > Git > Connected Git Repository > Disconnect**. Disabling future deployments does not delete checks already recorded on older commits. See [Vercel Git configuration](https://vercel.com/docs/project-configuration/git-configuration) and [disconnecting a repository](https://vercel.com/docs/project-configuration/git-settings).
+
 ## Run on macOS / Linux
 
 ```sh
