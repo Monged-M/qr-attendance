@@ -11,7 +11,9 @@ COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 
 COPY . .
-RUN useradd --create-home --uid 10001 app && mkdir /data && chown app:app /data
+RUN useradd --create-home --uid 10001 app \
+    && mkdir -p /data /app/instance \
+    && chown app:app /data /app/instance
 USER app
 VOLUME ["/data"]
 EXPOSE 8000
